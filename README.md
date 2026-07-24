@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohammad Askari</h1>
 <h3 align="center">A passionate full-stack developer from Iran</h3>
 
-<p align="left"> <a href="https://github-profile-trophy.vercel.app/?username=mohammad-420"></a> </p>
+[Mohammad-420](https://github-profile-trophy.vercel.app/?username=mohammad-420)
 
 - 🔭 I’m currently working on **MQL5 Experts**
 
